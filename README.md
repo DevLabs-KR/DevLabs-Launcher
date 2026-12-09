@@ -133,7 +133,7 @@ and authentication security.
 For project inquiries or API review requests,
 please contact:
 
-- Email: deblabs.kr@gmail.com
+- Email: deVlabs.kr@gmail.com
 
 ## Disclaimer
 
