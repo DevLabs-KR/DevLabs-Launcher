@@ -1,100 +1,46 @@
+<sub>DEVLABS &nbsp; / &nbsp; PRIVACY POLICY</sub>
 
-# Privacy Policy
+# 개인정보처리방침
 
-## DEVLABS Launcher
+DevLabs Launcher · Native Edition
 
-Status: Pre-release development
+[프로젝트 소개](README.md) &nbsp;·&nbsp; [최종 사용자 사용권 계약](EULA.md)
 
-## 1. Introduction
+<br>
 
-DEVLABS Launcher is an independent desktop
-application being developed for a Minecraft:
-Java Edition modded multiplayer server.
+## 01. 처리 목적과 항목
 
-This document describes the intended privacy
-and data handling practices of the application.
+런처는 Microsoft 계정 연결, Xbox 및 Minecraft 인증, 게임 설치와 실행, 서버 목록 및 업데이트 제공을 위해 계정 식별 정보, 프로필, 인증 토큰, 게임 및 런처 설정을 처리합니다.
 
-## 2. Information Processing
+다운로드 및 연결 과정에서 IP 주소 등 네트워크 정보가 서비스 제공자에게 전달될 수 있습니다.
 
-The application currently processes local
-launcher preferences and system information,
-including:
+## 02. 저장 및 보호
 
-- Operating system and architecture
-- Processor information
-- System memory
-- Game configuration
-- Launcher preferences
+인증 정보는 로컬 인증 캐시를 사용하며 Windows 사용자 계정 기반 암호화로 보호합니다. 게임 파일과 설정은 사용자 PC에 저장됩니다.
 
-Once authentication is implemented, the
-application may also process:
+비밀번호 입력은 Microsoft 공식 인증 페이지에서 이루어집니다.
 
-- Minecraft username
-- Minecraft UUID
-- Minecraft profile and skin information
-- Authentication and session tokens
+## 03. 외부 서비스
 
-## 3. Microsoft Authentication
+Microsoft, Xbox, Minecraft, Cloudflare 및 게임 파일 제공 서비스와 통신할 수 있습니다. 각 서비스의 개인정보 처리에는 해당 제공자의 정책이 적용됩니다.
 
-Users will authenticate directly through
-Microsoft's official authentication services.
+실제 운영 환경의 로그 보관 기간과 국외 처리 내역은 출시 전에 별도로 확정합니다.
 
-The launcher will not request, collect,
-or store Microsoft account passwords.
+## 04. 삭제 및 권리 행사
 
-Authentication will be implemented using
-OAuth 2.0 with PKCE.
+런처의 로그아웃 기능을 이용하여 계정 연결을 해제할 수 있습니다. 로컬 데이터 삭제는 필요한 게임 파일을 백업한 후 진행해 주세요.
 
-## 4. Purpose of Data Processing
+열람, 정정, 삭제 및 개인정보 관련 문의는 DevLabs 이메일로 요청할 수 있습니다.
 
-Information will be used for:
+## 05. 문의
 
-- User authentication
-- Minecraft access verification
-- Player profile management
-- Game installation and launching
-- Local launcher configuration
+**DevLabs**  
+[devlabs.kr@gmail.com](mailto:devlabs.kr@gmail.com)
 
-## 5. Data Storage and Security
+<br>
 
-Launcher preferences are stored locally
-on the user's device.
+---
 
-Sensitive authentication tokens are intended
-to be stored locally using operating-system-
-backed encryption.
+<sub>DEVLABS &nbsp; / &nbsp; PRIVACY POLICY</sub>
 
-Authentication tokens will not be exposed
-to the renderer process.
-
-## 6. Third-Party Services
-
-The launcher is intended to communicate with:
-
-- Microsoft authentication services
-- Xbox Live authentication services
-- Minecraft Services APIs
-- Game and modpack distribution services
-
-These services may be subject to their
-respective privacy policies.
-
-## 7. Data Removal
-
-Users will be able to remove stored
-authentication data through the planned
-account logout and removal features.
-
-## 8. Policy Updates
-
-This policy is a pre-release document and
-will be updated as the application develops.
-
-A finalized privacy policy will be provided
-before public distribution.
-
-## 9. Contact
-
-For privacy-related inquiries, please contact:
-
-Email : devlabs.kr@gmail.com
+<sub>© 2026 DevLabs. All rights reserved.</sub>

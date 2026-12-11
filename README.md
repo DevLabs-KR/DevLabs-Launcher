@@ -11,7 +11,9 @@
   <a href="#프로젝트-소개">프로젝트 소개</a> &nbsp;·&nbsp;
   <a href="#인터페이스">인터페이스</a> &nbsp;·&nbsp;
   <a href="DESIGN.md">디자인 노트</a> &nbsp;·&nbsp;
-  <a href="COPYRIGHT.md">저작권</a>
+  <a href="COPYRIGHT.md">저작권</a> &nbsp;·&nbsp;
+  <a href="PRIVACY.md">개인정보처리방침</a> &nbsp;·&nbsp;
+  <a href="EULA.md">EULA</a>
 </p>
 
 <br>
@@ -101,7 +103,12 @@ DevLabs Launcher는 Minecraft: Java Edition 서버의 접속 환경을 하나의
 
 런처는 Microsoft 계정 비밀번호를 직접 수집하지 않도록 설계되며, 인증 토큰의 안전한 저장과 자체 등록된 Microsoft 애플리케이션 클라이언트 ID 사용을 지향합니다. API 연동 및 승인 상태는 별도로 확인되어야 합니다.
 
-개인정보 처리에 관한 사항은 [개인정보 처리방침](PRIVACY.md)을 참고해 주세요.
+### 서비스 정책
+
+| 문서 | 안내 |
+| :--- | :--- |
+| [개인정보처리방침](PRIVACY.md) | 개인정보 처리 목적, 저장 및 보호, 외부 서비스, 권리 행사 |
+| [최종 사용자 사용권 계약 (EULA)](EULA.md) | 런처 사용권, 이용 제한, 업데이트 및 책임 |
 
 <br>
 
