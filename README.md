@@ -1,144 +1,133 @@
+<div align="center">
+  <h1>devlabs.</h1>
+  <p><strong>WORLD PLATFORM / NATIVE EDITION</strong></p>
+  <p>모험은 게임을 실행하기 전부터 시작된다.</p>
+  <p>게임과 현실의 경계를 연결하는 몰입형 인터페이스</p>
+  <p><code>UI/UX DESIGN SHOWCASE</code> · <code>ALL RIGHTS RESERVED</code></p>
+</div>
+
+![DevLabs Launcher — 홈 화면](screenshots/Home.webp)
 
 <div align="center">
-
-# DEVLABS LAUNCHER
-
-**A new way to experience Minecraft.**
-
-A custom desktop launcher for Minecraft: Java Edition.
-
-![Status](https://img.shields.io/badge/Status-In_Development-9078D2?style=flat-square)
-![Platform](https://img.shields.io/badge/Platform-Windows-202026?style=flat-square)
-![Electron](https://img.shields.io/badge/Electron-202026?style=flat-square&logo=electron)
-![React](https://img.shields.io/badge/React-202026?style=flat-square&logo=react)
-![TypeScript](https://img.shields.io/badge/TypeScript-202026?style=flat-square&logo=typescript)
-
+  <sub>DEVLABS LAUNCHER — 2026 DESIGN SHOWCASE</sub>
+  <br>
+  <a href="#디자인-철학">디자인 철학</a> · <a href="#인터페이스">인터페이스</a> · <a href="DESIGN.md">디자인 시스템</a> · <a href="COPYRIGHT.md">저작권 및 이용 정책</a>
 </div>
 
 ---
 
-![Launcher Home](screenshots/home.webp)
+## 프로젝트 소개
 
-## Overview
+**DevLabs Launcher**는 마인크래프트 서버와 플레이어를 연결하는 게임 런처입니다.
 
-DEVLABS Launcher is a custom desktop application
-being developed for a Minecraft: Java Edition
-modded multiplayer server.
+게임을 실행하기 위해 거쳐야 하는 화면을 넘어, 플레이어가 하나의 세계에 들어서기 전 그 세계의 분위기와 정체성을 처음 경험하는 공간으로 설계했습니다.
 
-Our goal is to provide a modern, minimal, and
-user-friendly launcher that simplifies modpack
-installation, game configuration, authentication,
-and game launching.
+배경에 펼쳐지는 세계관, 절제된 타이포그래피, 빛과 투명도가 만들어 내는 깊이, 그리고 명확한 정보 구조. 각각의 요소가 독립적으로 존재하기보다 하나의 브랜드 경험으로 이어지는 인터페이스를 지향합니다.
 
-The application is currently in pre-release
-development and is not yet publicly distributed.
+이 저장소는 DevLabs Launcher의 UI/UX 디자인을 소개하고 기록하기 위한 **디자인 쇼케이스**입니다. 소스코드, 편집 가능한 디자인 원본 및 재사용 가능한 디자인 리소스는 공개 대상에 포함하지 않습니다.
 
-## Features
+## 디자인 철학
 
-- Modern and minimal desktop interface
-- Server selection and management
-- Server-specific modpack installation (planned)
-- Microsoft account authentication (in development)
-- Minecraft profile and ownership verification (planned)
-- Automatic Java runtime management (planned)
-- Game file integrity verification (planned)
-- Memory allocation and game configuration
-- Download and update management (planned)
+> 기술은 드러나지 않게, 경험은 선명하게.
 
-## Screenshots
+### 01. 몰입 — Immersion
 
-### Server Selection
+인터페이스는 세계관을 가리는 장벽이 아니라 세계로 향하는 창이어야 합니다. 화면 전체를 채우는 풍경과 명암은 게임을 실행하기 전부터 모험의 분위기를 전달합니다.
 
-![Servers](screenshots/servers.webp)
+### 02. 절제 — Restraint
 
-### Account Authentication
+모든 요소가 주목받을 필요는 없습니다. 제한된 색상, 충분한 여백, 명확한 타이포그래피를 통해 중요한 정보만 자연스럽게 드러나도록 설계했습니다.
 
-![Account](screenshots/account.webp)
+### 03. 깊이 — Depth
 
-### Launcher Settings
+배경과 콘텐츠를 단순히 분리하는 대신, 반투명 표면과 부드러운 블러, 얇은 경계선을 통해 시각적 층위를 구성합니다. 공간감은 장식이 아니라 정보의 우선순위를 전달하는 수단입니다.
 
-![Settings](screenshots/settings.webp)
+### 04. 일관성 — Continuity
 
-### Download Management
+홈에서 계정, 다운로드, 설정에 이르기까지 서로 다른 목적의 화면이 같은 시각 언어를 공유합니다. 화면이 바뀌더라도 하나의 플랫폼 안에 머무르는 감각을 유지하는 것이 목표입니다.
 
-![Downloads](screenshots/downloads.webp)
+## 인터페이스
 
-## Development Status
+### 01 / 홈 — 세계로 향하는 첫 번째 관문
 
-- [x] Project initialization
-- [x] Desktop application architecture
-- [x] Design system
-- [x] Launcher user interface
-- [x] Server selection interface
-- [x] Local settings management
-- [x] System information detection
-- [ ] Microsoft account authentication
-- [ ] Minecraft ownership verification
-- [ ] Secure authentication token storage
-- [ ] Java runtime management
-- [ ] Minecraft installation engine
-- [ ] Mod loader integration
-- [ ] Game launching
-- [ ] Public release
+![홈 화면](screenshots/Home.webp)
 
-## Technology Stack
+세계관을 중심으로 화면을 구성하고, 서버 선택과 상태 정보, 게임 시작, 최근 소식을 하나의 흐름으로 연결했습니다. 플레이어의 시선은 풍경에서 서버의 이름으로, 다시 다음 행동으로 자연스럽게 이동합니다.
 
-| Technology | Purpose |
-| --- | --- |
-| Electron | Desktop application |
-| Node.js | Launcher engine |
-| React | User interface |
-| TypeScript | Type-safe development |
-| SCSS | Design system |
-| Zustand | State management |
-| Motion | UI animations |
+### 02 / 계정 — 모험의 시작을 연결하다
 
-## Minecraft API Usage
+![계정 화면](screenshots/Login.webp)
 
-The launcher requires access to Minecraft Services
-APIs to authenticate legitimate Minecraft players
-and support authenticated game launching.
+명확한 로그인 동작과 서정적인 비주얼이 균형을 이루는 화면입니다. 인증이라는 기능적 절차를 최소한의 정보와 하나의 주요 행동으로 정돈하여, 세계관의 여운이 이어지도록 구성했습니다.
 
-The intended API usage includes:
+### 03 / 다운로드 — 기다림을 이해할 수 있는 시간으로
 
-- Microsoft OAuth authentication
-- Xbox Live and XSTS authentication
-- Minecraft access token acquisition
-- Minecraft entitlement verification
-- Minecraft profile retrieval
+![다운로드 화면](screenshots/Download.webp)
 
-## Authentication & Security
+설치 및 업데이트 과정의 복잡성을 진행률, 작업 단계, 전송 정보라는 명확한 구조로 정리했습니다. 현재 상태를 이해하고 다음 행동을 판단할 수 있도록 정보의 밀도와 시각적 위계를 조절했습니다.
 
-The application is designed to use Microsoft OAuth
-2.0 Authorization Code Flow with PKCE.
+### 04 / 설정 — 복잡한 기능을 단정하게
 
-Microsoft account passwords will not be collected
-by the launcher.
+![설정 화면](screenshots/Setting.webp)
 
-Sensitive authentication tokens will be managed
-within the Electron main process using
-operating-system-backed encryption.
+카테고리 탐색과 세부 옵션을 분리하고, 설명과 조작 요소를 일정한 규칙으로 배치했습니다. 기능의 다양성을 유지하면서도 인터페이스 자체가 부담이 되지 않도록 설계했습니다.
 
-The launcher will use its own registered Microsoft
-Application Client ID.
+### 05 / 뉴스 및 업데이트 — 세계의 이야기가 이어지는 공간
 
-## Privacy Policy
+![전체 소식 팝업](screenshots/News%26Updates.webp)
 
-Please refer to our [Privacy Policy](PRIVACY.md)
-for information about intended data handling
-and authentication security.
+공지사항, 패치노트, 이벤트, 미디어를 카드 중심의 콘텐츠 구조로 구성했습니다. 배경의 블러와 독립적인 레이어는 현재 맥락을 잃지 않으면서 콘텐츠에 집중할 수 있도록 돕습니다.
 
-## Contact
+## 디자인 시스템
 
-For project inquiries or API review requests,
-please contact:
+DevLabs의 시각 언어는 짙은 색조, 선명한 대비, 반투명 표면, 정제된 타이포그래피를 기반으로 합니다. 시각적 효과는 인터페이스의 목적을 보조하며, 콘텐츠와 사용자의 행동보다 앞서지 않는 것을 원칙으로 합니다.
 
-- Email: devlabs.kr@gmail.com
+세부적인 디자인 원칙 및 화면별 설계 의도는 [디자인 시스템 및 설계 철학](DESIGN.md)에서 확인할 수 있습니다.
 
-## Disclaimer
 
-This project is an independent, unofficial
-Minecraft launcher.
+## 개발 및 서비스 안내
 
-It is not affiliated with, endorsed by, or
-associated with Mojang Studios or Microsoft.
+현재 저장소는 개발 중인 Minecraft: Java Edition 커스텀 런처의 디자인과 프로젝트 정보를 공개하는 공간입니다. 공개 이미지는 화면의 설계 방향을 소개하며, 모든 기능의 구현·검증 또는 정식 배포를 보증하지 않습니다.
+
+### 인증 및 Minecraft API
+
+정품 Minecraft 계정을 사용하는 플레이어의 인증과 게임 실행을 지원하기 위해 다음 API 사용을 목표로 합니다.
+
+- Microsoft OAuth 2.0 Authorization Code Flow (PKCE)
+- Xbox Live 및 XSTS 인증
+- Minecraft 액세스 토큰 발급, 게임 소유권 확인 및 프로필 조회
+
+런처는 Microsoft 계정 비밀번호를 직접 수집하지 않도록 설계되며, 인증 토큰의 안전한 저장과 자체 등록된 Microsoft 애플리케이션 클라이언트 ID 사용을 지향합니다. API 연동 및 승인 상태는 별도로 확인되어야 합니다.
+
+### 개인정보 처리방침 및 문의
+
+- [개인정보 처리방침](PRIVACY.md)
+- 프로젝트 및 API 검토 관련 문의: devlabs.kr@gmail.com
+
+
+---
+
+## 저작권 및 무단 사용 금지
+
+**Copyright © 2026 DevLabs. All rights reserved.**
+
+> [!IMPORTANT]
+> 본 저장소는 디자인 공개 및 열람을 위한 쇼케이스이며, 오픈소스 프로젝트 또는 무료 디자인 리소스가 아닙니다. DevLabs가 독자적으로 창작하고 권리를 보유하는 디자인에 대한 모든 권리는 해당 권리자에게 유보됩니다.
+>
+> 권리자의 사전 서면 허가 없이 보호되는 디자인 표현, 화면 구성, 그래픽 및 공개 이미지를 복제·모방·변형·2차 가공·재배포하거나, 이를 기반으로 다른 프로젝트를 제작 및 공개하는 등 저작권을 침해하는 행위를 금지합니다. 상업적·비상업적 이용 여부를 불문합니다.
+>
+> 무단 이용 또는 권리 침해가 확인될 경우 증거 확보, 게시물 삭제 및 사용 중단 요청, 플랫폼 저작권 침해 신고, 손해배상 청구 및 필요한 민·형사상 법적 절차를 포함하여 관련 법령이 허용하는 범위에서 강력하게 대응할 방침입니다.
+
+GitHub의 공개 저장소 약관상 허용되는 열람 및 서비스 내 포크, 관련 법령에 따라 허용되는 이용은 예외입니다. 공개 사실 자체가 디자인을 다른 프로젝트에 재사용할 수 있는 권한을 의미하지 않습니다.
+
+자세한 사항은 [저작권 및 이용 정책](COPYRIGHT.md)을 참고하세요.
+
+Minecraft, Microsoft 및 화면에 표시된 제3자 상표·콘텐츠의 권리는 각 권리자에게 있습니다. 본 프로젝트는 해당 기업의 공식 제품이나 제휴 프로젝트임을 의미하지 않습니다.
+
+---
+
+<div align="center">
+  <h3>devlabs.</h3>
+  <p>세계로 들어가는 순간을 디자인합니다.</p>
+  <sub>© 2026 DevLabs. All rights reserved.</sub>
+</div>
